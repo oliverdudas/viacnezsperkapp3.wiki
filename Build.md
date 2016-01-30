@@ -6,6 +6,10 @@
 
 **mvn appengine:update** - uploading app to production App Engine
 
+## [frontend maven plugin](https://github.com/eirslett/frontend-maven-plugin)
+
+**mvn frontend:gulp** - executes the gulp build defined in pom
+
 # idea
 setup **Google AppEngine Dev Server** plugin
 - tab **Server** -> **Application server** -> **Configure** -> add libraries from mavenrepo
