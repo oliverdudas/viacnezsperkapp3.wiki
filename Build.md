@@ -5,6 +5,7 @@
 **mvn appengine:devserver** - running the app in devsever - http://localhost:8080/
 
 **mvn appengine:update** - uploading app to production App Engine
+- to change appengine app, or credentials, execute: **gcloud auth login** in Google Cloud SDK Shell
 
 ## [frontend maven plugin](https://github.com/eirslett/frontend-maven-plugin)
 
