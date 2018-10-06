@@ -6,7 +6,7 @@
 agement='AUTOMATIC' 
 5. done
 
-# Http to Https autoredirect
+# Http to Https autoredirect (https://cloud.google.com/appengine/docs/standard/java/config/webxml#Security_and_Authentication)
 web.xml
 ```
 <web-app>
